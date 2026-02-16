@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+gunicorn
+pytest
+httpx
+google-cloud-logging

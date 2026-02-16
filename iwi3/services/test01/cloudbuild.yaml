@@ -1,0 +1,14 @@
+steps:
+  # Dockerビルド
+  # TBD 環境の指定方法については暫定 v**の部分を変更するイメージ
+  - name: 'gcr.io/cloud-builders/docker'
+    args: [
+      'build',
+      '-t', 'asia-northeast1-docker.pkg.dev/iwi-dev/authentication-infrastructure-repo/authtest:v3',
+      '-f', 'services/test01/Dockerfile',
+      '.'
+    ]
+
+# 作成したイメージを Artifact Registry に保存する指定
+images:
+  - 'asia-northeast1-docker.pkg.dev/iwi-dev/authentication-infrastructure-repo/authtest:v3'
